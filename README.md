@@ -6,7 +6,8 @@ A responsive, single-page portfolio website for GitHub Pages.
 - `index.html` — portfolio content and structure
 - `styles.css` — responsive styling
 - `script.js` — mobile navigation and footer year
-- `assets/google-agile-essentials-certificate.pdf` — uploaded Google Agile Essentials certificate (if included)
+- `assets/google-agile-essentials-certificate.pdf` — Google Agile Essentials certificate
+- `assets/pspo-i-certificate.pdf` — Professional Scrum Product Owner I certificate
 
 ## Publish with GitHub Pages
 1. Create a new public GitHub repository, for example `parismita-portfolio`.
